@@ -1,0 +1,25 @@
+game_id,game_date,team_abbreviation,star_name,status_1pm
+401704648,2024-10-25,MEM,Jaren Jackson Jr.,Doubtful
+401704720,2024-11-04,MIL,Giannis Antetokounmpo,Questionable
+401703383,2024-11-15,NY,Karl-Anthony Towns,Questionable
+401704859,2024-11-27,DET,Cade Cunningham,Doubtful
+401704857,2024-11-27,LAC,Norman Powell,Questionable
+401704883,2024-12-02,CHI,Coby White,Questionable
+401704916,2024-12-08,ATL,Jalen Johnson,Questionable
+401734903,2024-12-10,DAL,P.J. Washington,Questionable
+401736806,2024-12-13,CHI,Nikola Vucevic,Questionable
+401704958,2024-12-23,UTAH,Keyonte George,Doubtful
+401705025,2025-01-01,TOR,RJ Barrett,Questionable
+401705030,2025-01-02,BOS,Jaylen Brown,Questionable
+401705144,2025-01-17,NY,Karl-Anthony Towns,Questionable
+401705242,2025-01-30,HOU,Alperen Sengun,Questionable
+401705255,2025-02-01,HOU,Alperen Sengun,Questionable
+401705304,2025-02-07,DET,Cade Cunningham,Questionable
+401705346,2025-02-12,DEN,Michael Porter Jr.,Questionable
+401705359,2025-02-20,LAC,Norman Powell,Questionable
+401705402,2025-02-26,BOS,Jaylen Brown,Questionable
+401705413,2025-02-27,DAL,P.J. Washington,Questionable
+401705506,2025-03-11,CLE,Donovan Mitchell,Questionable
+401705572,2025-03-19,DEN,Nikola Jokic,Questionable
+401705577,2025-03-20,IND,Tyrese Haliburton,Questionable
+401705700,2025-04-06,TOR,Scottie Barnes,Questionable

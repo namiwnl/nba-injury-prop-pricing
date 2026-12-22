@@ -1,0 +1,92 @@
+90 tests
+                                       family                                           test snapshot     n  games   hit  breakeven    roi    se  roi_2023-24  roi_2024-25    clv     p  bh_q  survivor
+                           F4 off-market line            over a low line / under a high line     pick  6803    367 0.585      0.615 -0.047 0.007       -0.053       -0.038 -0.048 0.000 0.000     False
+                                F1 blind side                                       over all    close 10483    242 0.484      0.513 -0.060 0.010       -0.061       -0.058    NaN 0.000 0.000     False
+                           F4 off-market line            over a low line / under a high line    close  6518    242 0.572      0.602 -0.047 0.008       -0.052       -0.040    NaN 0.000 0.000     False
+                                 F5 line size                    under, reb/ast line 1.5-2.5     pick  1933    362 0.470      0.533 -0.118 0.022       -0.106       -0.129 -0.037 0.000 0.000     False
+                                F1 blind side                                  under assists     pick  3036    374 0.486      0.532 -0.087 0.016       -0.070       -0.102 -0.031 0.000 0.000     False
+                                F1 blind side                                  over rebounds    close  3539    242 0.471      0.510 -0.079 0.015       -0.090       -0.068    NaN 0.000 0.000     False
+                                 F5 line size                     over, reb/ast line 1.5-2.5    close  2905    242 0.488      0.525 -0.078 0.018       -0.082       -0.074    NaN 0.000 0.000     False
+                             F10 star context           over, teammates of Questionable star    close  5215    242 0.485      0.514 -0.061 0.014       -0.065       -0.057    NaN 0.000 0.000     False
+                             F10 star context           over, opponents of Questionable star    close  5268    242 0.483      0.512 -0.058 0.014       -0.058       -0.059    NaN 0.000 0.000     False
+                                F1 blind side                                      under all     pick  9198    374 0.503      0.526 -0.043 0.011       -0.031       -0.054 -0.029 0.000 0.001     False
+                                     F6 juice  bet the longshot when consensus is past 58/42    close  1170    241 0.362      0.413 -0.123 0.033       -0.088       -0.159    NaN 0.000 0.001     False
+                                F1 blind side                                   over assists    close  3474    242 0.488      0.514 -0.055 0.015       -0.060       -0.051    NaN 0.000 0.002     False
+                              F9 back-to-back        over, team on 2nd night of back-to-back    close  1650     69 0.466      0.513 -0.091 0.026       -0.086       -0.097    NaN 0.001 0.004     False
+                                F1 blind side                                  over rebounds     pick  3085    374 0.486      0.514 -0.056 0.018       -0.076       -0.038 -0.013 0.002 0.011     False
+                                F1 blind side                                    over points     pick  3077    374 0.492      0.518 -0.049 0.016       -0.049       -0.049 -0.007 0.002 0.012     False
+                                F1 blind side                                       over all     pick  9198    374 0.497      0.515 -0.034 0.011       -0.046       -0.023 -0.011 0.002 0.014     False
+                             F10 star context          under, teammates of Questionable star     pick  3542    335 0.498      0.526 -0.053 0.018       -0.034       -0.070 -0.040 0.003 0.018     False
+                                F1 blind side                                    over points    close  3470    242 0.492      0.515 -0.044 0.015       -0.033       -0.055    NaN 0.004 0.020     False
+                             F10 star context           over, opponents of Questionable star     pick  5656    371 0.494      0.515 -0.040 0.014       -0.046       -0.033 -0.019 0.005 0.026     False
+                             F10 star context          under, opponents of Questionable star     pick  5656    371 0.506      0.526 -0.037 0.014       -0.030       -0.043 -0.022 0.008 0.035     False
+                        F7 own status at 1 PM              over, player himself Questionable     pick   409    111 0.445      0.513 -0.137 0.052       -0.135       -0.139 -0.019 0.009 0.038     False
+                                 F5 line size                             over, points >= 25     pick   311    230 0.447      0.516 -0.138 0.056       -0.190       -0.064 -0.006 0.013 0.053     False
+                                F1 blind side                                  under assists    close  3474    242 0.512      0.529 -0.036 0.015       -0.034       -0.038    NaN 0.014 0.055     False
+                            F11 pricing model                         model vs market >= 10%     pick  3050    368 0.540      0.517  0.045 0.019        0.049        0.042 -0.021 0.018 0.066      True
+               F12 follow the book that moved                  leader = betmgm, moved 3+ pts    close   741    205 0.452      0.488 -0.081 0.034       -0.076       -0.082    NaN 0.018 0.066     False
+                                 F5 line size                             over, points >= 25    close   216    170 0.435      0.511 -0.148 0.066       -0.213       -0.058    NaN 0.025 0.088     False
+                        F7 own status at 1 PM                  over, player himself Probable    close   297     76 0.448      0.512 -0.128 0.059       -0.138       -0.122    NaN 0.028 0.094     False
+                                 F5 line size                              over, points < 10    close  1361    240 0.491      0.519 -0.056 0.026       -0.022       -0.088    NaN 0.032 0.102     False
+                                 F5 line size                    under, reb/ast line 1.5-2.5    close  2905    242 0.512      0.528 -0.036 0.017       -0.030       -0.042    NaN 0.039 0.120     False
+                                     F6 juice bet the favourite when consensus is past 58/42     pick   913    324 0.610      0.640 -0.045 0.025       -0.065       -0.027 -0.051 0.070 0.205     False
+               F12 follow the book that moved          leader = williamhill_us, moved 3+ pts    close   587    204 0.545      0.506  0.078 0.043        0.183       -0.049    NaN 0.071 0.205     False
+F13 model+market blend (fit 23-24, bet 24-25)                          blend vs market >= 2%     pick  1687    170 0.532      0.509  0.043 0.025          NaN          NaN -0.013 0.085 0.239     False
+                                F1 blind side                                      under all    close 10483    242 0.516      0.524 -0.016 0.010       -0.014       -0.019    NaN 0.093 0.254     False
+               F12 follow the book that moved                     leader = any, moved 3+ pts    close  3108    242 0.492      0.504 -0.027 0.017       -0.030       -0.024    NaN 0.114 0.299     False
+                                F1 blind side                                   under points     pick  3077    374 0.508      0.521 -0.025 0.016       -0.025       -0.024 -0.031 0.121 0.299     False
+                              F9 back-to-back       under, team on 2nd night of back-to-back     pick  1078     83 0.498      0.528 -0.054 0.035       -0.043       -0.066 -0.031 0.123 0.299     False
+         F2 line shopping (EV vs other books)                                        EV > 6%     pick    56     52 0.536      0.448  0.221 0.144        0.112        0.338  0.001 0.125 0.299     False
+                            F11 pricing model                          model vs market >= 5%     pick  5713    369 0.528      0.519  0.021 0.014        0.028        0.013 -0.022 0.128 0.299     False
+                            F11 pricing model                          model vs market >= 5%    close  7248    236 0.513      0.521 -0.018 0.012       -0.016       -0.020    NaN 0.129 0.299     False
+                                 F5 line size                            under, points >= 25    close   216    170 0.565      0.515  0.097 0.066        0.157        0.013    NaN 0.141 0.302     False
+               F12 follow the book that moved               leader = betrivers, moved 3+ pts    close  1011    227 0.501      0.523 -0.044 0.030       -0.028       -0.057    NaN 0.142 0.302     False
+                                     F6 juice  bet the longshot when consensus is past 58/42     pick   913    324 0.390      0.415 -0.056 0.038       -0.021       -0.088 -0.003 0.142 0.302     False
+               F12 follow the book that moved          leader = williamhill_us, moved 3+ pts     pick   220    147 0.550      0.500  0.098 0.067        0.053        0.188 -0.007 0.145 0.302     False
+                                F1 blind side                                   under points    close  3470    242 0.508      0.519 -0.022 0.015       -0.035       -0.008    NaN 0.148 0.302     False
+         F2 line shopping (EV vs other books)                                        EV > 0%    close  2916    242 0.474      0.486 -0.027 0.019       -0.013       -0.039    NaN 0.156 0.311     False
+                             F10 star context           over, teammates of Questionable star     pick  3542    335 0.502      0.515 -0.025 0.019       -0.045       -0.007  0.001 0.188 0.368     False
+                                 F5 line size                      over, reb/ast line >= 8.5    close   505    229 0.473      0.502 -0.054 0.043       -0.125        0.033    NaN 0.213 0.409     False
+                             F10 star context          under, teammates of Questionable star    close  5215    242 0.515      0.523 -0.017 0.014       -0.013       -0.021    NaN 0.223 0.418     False
+               F12 follow the book that moved                  leader = bovada, moved 3+ pts    close   474    191 0.546      0.515  0.053 0.045       -0.002        0.078    NaN 0.241 0.442     False
+                                 F5 line size                            under, points >= 25     pick   311    230 0.553      0.519  0.064 0.055        0.120       -0.016 -0.027 0.248 0.442     False
+                                 F5 line size                     under, reb/ast line >= 8.5     pick   675    344 0.502      0.522 -0.041 0.035       -0.018       -0.068 -0.020 0.251 0.442     False
+                             F10 star context          under, opponents of Questionable star    close  5268    242 0.517      0.525 -0.015 0.014       -0.014       -0.016    NaN 0.265 0.450     False
+               F12 follow the book that moved                  leader = betmgm, moved 3+ pts     pick   239    151 0.456      0.494 -0.077 0.069       -0.053       -0.084 -0.012 0.265 0.450     False
+                                 F5 line size                             under, points < 10     pick   669    264 0.502      0.524 -0.043 0.039        0.018       -0.080 -0.032 0.272 0.453     False
+         F2 line shopping (EV vs other books)                                        EV > 2%    close  1375    239 0.463      0.478 -0.033 0.030       -0.027       -0.037    NaN 0.279 0.456     False
+                                 F5 line size                              over, points < 10     pick   669    264 0.498      0.520 -0.042 0.039       -0.106       -0.002 -0.012 0.289 0.458     False
+                                F1 blind side                                 under rebounds     pick  3085    374 0.514      0.524 -0.018 0.017        0.000       -0.036 -0.024 0.290 0.458     False
+                        F7 own status at 1 PM             under, player himself Questionable     pick   409    111 0.555      0.527  0.051 0.052        0.045        0.056 -0.020 0.324 0.503     False
+                        F7 own status at 1 PM                 under, player himself Probable    close   297     76 0.552      0.522  0.059 0.061        0.075        0.049    NaN 0.333 0.508     False
+                                 F5 line size                             under, points < 10    close  1361    240 0.509      0.522 -0.025 0.026       -0.063        0.014    NaN 0.341 0.511     False
+               F12 follow the book that moved                 leader = fanduel, moved 3+ pts    close   679    220 0.476      0.497 -0.038 0.041        0.013       -0.094    NaN 0.347 0.511     False
+               F12 follow the book that moved               leader = betrivers, moved 3+ pts     pick   640    266 0.505      0.524 -0.035 0.038        0.020       -0.064 -0.013 0.356 0.517     False
+F13 model+market blend (fit 23-24, bet 24-25)                          blend vs market >= 4%     pick   434    135 0.528      0.504  0.042 0.048          NaN          NaN -0.009 0.382 0.545     False
+                            F11 pricing model                         model vs market >= 10%    close  4685    236 0.515      0.520 -0.012 0.015       -0.003       -0.022    NaN 0.422 0.594     False
+                                 F5 line size                      over, reb/ast line >= 8.5     pick   675    344 0.498      0.511 -0.028 0.036       -0.049       -0.003 -0.013 0.432 0.598     False
+                        F7 own status at 1 PM                 under, player himself Probable     pick   358     93 0.494      0.522 -0.046 0.059       -0.016       -0.069 -0.037 0.439 0.599     False
+                        F7 own status at 1 PM              over, player himself Questionable    close   555    127 0.490      0.511 -0.035 0.049       -0.057       -0.012    NaN 0.474 0.618     False
+                              F9 back-to-back       under, team on 2nd night of back-to-back    close  1650     69 0.534      0.524  0.018 0.026        0.012        0.026    NaN 0.474 0.618     False
+               F12 follow the book that moved                 leader = fanduel, moved 3+ pts     pick   283    185 0.512      0.495  0.041 0.058        0.016        0.076 -0.001 0.481 0.618     False
+                         F8 back from absence              over, missed 3+ games before this    close   177     53 0.480      0.517 -0.060 0.086       -0.105       -0.020    NaN 0.484 0.618     False
+                                 F5 line size                     over, reb/ast line 1.5-2.5     pick  1933    362 0.530      0.523  0.016 0.023        0.012        0.019 -0.018 0.487 0.618     False
+               F12 follow the book that moved                     leader = any, moved 3+ pts     pick  1875    353 0.497      0.506 -0.015 0.024       -0.030       -0.002 -0.008 0.534 0.668     False
+               F12 follow the book that moved              leader = draftkings, moved 3+ pts     pick   265    146 0.479      0.497 -0.036 0.061       -0.327        0.033 -0.004 0.552 0.680     False
+                                F1 blind side                                 under rebounds    close  3539    242 0.529      0.523  0.009 0.015        0.026       -0.009    NaN 0.564 0.686     False
+                         F8 back from absence              over, missed 3+ games before this     pick    90     27 0.478      0.517 -0.063 0.124        0.294       -0.260 -0.027 0.610 0.729     False
+                              F9 back-to-back        over, team on 2nd night of back-to-back     pick  1078     83 0.502      0.513 -0.018 0.036       -0.028       -0.007 -0.011 0.615 0.729     False
+         F2 line shopping (EV vs other books)                                        EV > 6%    close   270    145 0.448      0.459 -0.027 0.066        0.074       -0.107    NaN 0.682 0.797     False
+                        F7 own status at 1 PM             under, player himself Questionable    close   555    127 0.510      0.521 -0.019 0.048        0.002       -0.042    NaN 0.695 0.802     False
+                                 F5 line size                     under, reb/ast line >= 8.5    close   505    229 0.527      0.520  0.016 0.042        0.085       -0.069    NaN 0.708 0.806     False
+         F2 line shopping (EV vs other books)                                        EV > 4%     pick   174    125 0.471      0.465  0.031 0.086       -0.049        0.100  0.006 0.716 0.806     False
+         F2 line shopping (EV vs other books)                                        EV > 2%     pick   517    250 0.484      0.479  0.013 0.046       -0.057        0.069  0.009 0.784 0.871     False
+                                F1 blind side                                   over assists     pick  3036    374 0.514      0.514  0.004 0.017       -0.012        0.019 -0.015 0.806 0.878     False
+                                     F6 juice bet the favourite when consensus is past 58/42    close  1170    241 0.638      0.641 -0.005 0.021       -0.030        0.020    NaN 0.810 0.878     False
+         F2 line shopping (EV vs other books)                                        EV > 4%    close   580    202 0.466      0.467 -0.009 0.044        0.014       -0.026    NaN 0.831 0.880     False
+         F2 line shopping (EV vs other books)                                        EV > 0%     pick  1566    347 0.484      0.488 -0.005 0.026        0.014       -0.020  0.001 0.831 0.880     False
+                        F7 own status at 1 PM                  over, player himself Probable     pick   358     93 0.506      0.516 -0.011 0.062       -0.049        0.018  0.000 0.857 0.897     False
+               F12 follow the book that moved              leader = draftkings, moved 3+ pts    close   474    169 0.498      0.493  0.005 0.045       -0.080        0.026    NaN 0.905 0.936     False
+               F12 follow the book that moved                  leader = bovada, moved 3+ pts     pick   291    162 0.515      0.522 -0.005 0.051       -0.080        0.018 -0.006 0.920 0.938     False
+                         F8 back from absence             under, missed 3+ games before this     pick    90     27 0.522      0.524  0.011 0.117       -0.351        0.210 -0.010 0.927 0.938     False
+                         F8 back from absence             under, missed 3+ games before this    close   177     53 0.520      0.524  0.003 0.082        0.059       -0.045    NaN 0.967 0.967     False

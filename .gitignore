@@ -1,0 +1,12 @@
+# API keys: never commit
+*key*.txt
+*key*.txt.rtf
+*.rtf
+# downloaded / paid data (re-create with the download scripts)
+*/data/
+step3/oddsapi_raw.zip
+# outputs that contain raw odds
+step3/output/*rows*.csv
+step4/output/pricing_vs_market.csv
+__pycache__/
+.DS_Store

@@ -1,0 +1,62 @@
+STEP 4: PRICING MODEL (fit on 2023-24, tested on 2024-25)
+
+Spread (negative binomial size; bigger = closer to Poisson): points 2.9, rebounds 8.0, assists 8.4
+
+A. Projection accuracy, all 2024-25 player-games (mean absolute error)
+   stat        model  season avg so far
+   minutes      5.19               5.28
+   points       4.71               4.74
+   rebounds     1.94               1.96
+   assists      1.37               1.37
+
+B. Versus the market, 2024-25 1 PM lines (5006 props, 170 games)
+   mean (projection - line): -0.05   corr(projection, line) by stat: assists 0.96, points 0.96, rebounds 0.96
+   Brier score: model 0.2537  market 0.2474  coin flip 0.2500   (model - market +0.0063, SE 0.0015)
+   Logistic over ~ market + model: market coef 0.85 (SE 0.16), model coef 0.26 (SE 0.08)
+   Calibration of the model (predicted P(over) bin -> actual over rate):
+     (0.0, 0.35]   n=  644  model 0.29  market 0.47  actual 0.44
+     (0.35, 0.45]  n= 2033  model 0.40  market 0.48  actual 0.48
+     (0.45, 0.55]  n= 1636  model 0.50  market 0.50  actual 0.52
+     (0.55, 0.65]  n=  552  model 0.59  market 0.53  actual 0.57
+     (0.65, 1.0]   n=  141  model 0.70  market 0.57  actual 0.63
+   model 5+ pts above market (bet over): n=646, side won 54.2% vs market-implied 48.7% (gap +0.055, SE 0.021)
+   model 5+ pts below market (bet under): n=2450, side won 52.2% vs market-implied 50.3% (gap +0.019, SE 0.011)
+
+B. Versus the market, 2023-24 1 PM lines (4887 props, 199 games)
+   mean (projection - line): -0.21   corr(projection, line) by stat: assists 0.95, points 0.96, rebounds 0.96
+   Brier score: model 0.2540  market 0.2485  coin flip 0.2500   (model - market +0.0055, SE 0.0018)
+   Logistic over ~ market + model: market coef 0.60 (SE 0.17), model coef 0.27 (SE 0.08)
+   Calibration of the model (predicted P(over) bin -> actual over rate):
+     (0.0, 0.35]   n=  784  model 0.29  market 0.48  actual 0.44
+     (0.35, 0.45]  n= 1951  model 0.40  market 0.49  actual 0.47
+     (0.45, 0.55]  n= 1420  model 0.49  market 0.50  actual 0.49
+     (0.55, 0.65]  n=  564  model 0.59  market 0.53  actual 0.58
+     (0.65, 1.0]   n=  168  model 0.70  market 0.56  actual 0.60
+   model 5+ pts above market (bet over): n=680, side won 52.8% vs market-implied 48.6% (gap +0.042, SE 0.023)
+   model 5+ pts below market (bet under): n=2594, side won 53.4% vs market-implied 49.9% (gap +0.035, SE 0.010)
+
+B. Versus the market, 2024-25 closing lines (5124 props, 119 games)
+   mean (projection - line): -0.29   corr(projection, line) by stat: assists 0.92, points 0.93, rebounds 0.92
+   Brier score: model 0.2646  market 0.2450  coin flip 0.2500   (model - market +0.0196, SE 0.0022)
+   Logistic over ~ market + model: market coef 1.58 (SE 0.15), model coef -0.05 (SE 0.04)
+   Calibration of the model (predicted P(over) bin -> actual over rate):
+     (0.0, 0.35]   n= 1277  model 0.26  market 0.48  actual 0.47
+     (0.35, 0.45]  n= 1722  model 0.40  market 0.48  actual 0.46
+     (0.45, 0.55]  n= 1359  model 0.49  market 0.50  actual 0.51
+     (0.55, 0.65]  n=  568  model 0.59  market 0.53  actual 0.51
+     (0.65, 1.0]   n=  198  model 0.70  market 0.56  actual 0.58
+   model 5+ pts above market (bet over): n=714, side won 49.2% vs market-implied 49.3% (gap -0.002, SE 0.019)
+   model 5+ pts below market (bet under): n=2862, side won 51.7% vs market-implied 50.4% (gap +0.013, SE 0.009)
+
+B. Versus the market, 2023-24 closing lines (5322 props, 117 games)
+   mean (projection - line): -0.59   corr(projection, line) by stat: assists 0.90, points 0.92, rebounds 0.90
+   Brier score: model 0.2677  market 0.2467  coin flip 0.2500   (model - market +0.0210, SE 0.0030)
+   Logistic over ~ market + model: market coef 1.08 (SE 0.14), model coef 0.08 (SE 0.04)
+   Calibration of the model (predicted P(over) bin -> actual over rate):
+     (0.0, 0.35]   n= 1765  model 0.24  market 0.48  actual 0.45
+     (0.35, 0.45]  n= 1645  model 0.40  market 0.49  actual 0.47
+     (0.45, 0.55]  n= 1193  model 0.50  market 0.50  actual 0.50
+     (0.55, 0.65]  n=  515  model 0.59  market 0.53  actual 0.54
+     (0.65, 1.0]   n=  204  model 0.70  market 0.57  actual 0.54
+   model 5+ pts above market (bet over): n=674, side won 48.1% vs market-implied 49.3% (gap -0.012, SE 0.022)
+   model 5+ pts below market (bet under): n=3221, side won 52.6% vs market-implied 50.4% (gap +0.022, SE 0.010)

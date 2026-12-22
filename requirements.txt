@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14
+requests>=2.31
+scipy>=1.10
+statsmodels>=0.14
+nbainjuries>=1.1

@@ -1,0 +1,22 @@
+STEP 3 PRICE CHECK (24 games, 2024-25; star Questionable/Doubtful at ~1 PM, then sat)
+
+1. Calibration: over hit rate minus fair price (positive = overs underpriced)
+   group      stat         n  fair P(over)  hit rate     gap     SE
+   opponents  assists     55         0.480     0.527  +0.048  0.056
+   opponents  points      54         0.497     0.574  +0.077  0.041
+   opponents  rebounds    54         0.495     0.481  -0.014  0.076
+   teammates  assists     45         0.490     0.622  +0.132  0.067
+   teammates  points      48         0.497     0.646  +0.148  0.063
+   teammates  rebounds    47         0.491     0.553  +0.062  0.100
+   opponents  ALL        163         0.491     0.528  +0.037  0.034
+   teammates  ALL        140         0.493     0.607  +0.114  0.052
+   teammates minus opponents: +0.077
+
+2. How far lines moved above a teammate's usual median (both-stars-in games before this date)
+   stat         n  line - usual  actual - usual
+   assists     45         +0.29           +0.90
+   points      47         +1.10           +2.53
+   rebounds    46         +0.33           +0.85
+   (opp) assists   54         +0.22           +0.41
+   (opp) points   54         +0.79           +1.82
+   (opp) rebounds   53         +0.21           +0.24

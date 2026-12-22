@@ -1,0 +1,36 @@
+STEP 3b PRICE CHECK (The Odds API, 2023-24 and 2024-25)
+Lines matched to box scores: 93% (the rest: did not play or name mismatch)
+
+Gap = over hit rate minus margin-free price. Positive = overs were underpriced.
+
+A. CLOSING lines, games where the star sat
+   group                            n  games  fair P(over)    hit     gap     SE
+   opponents                     5428    242         0.495  0.481  -0.014  0.007
+   teammates                     5366    242         0.496  0.482  -0.014  0.007
+   group                            n  games  fair P(over)    hit     gap     SE
+   opponents / assists           1777    242         0.491  0.484  -0.007  0.010
+   opponents / points            1812    242         0.499  0.492  -0.007  0.011
+   opponents / rebounds          1839    242         0.494  0.467  -0.027  0.011
+   teammates / assists           1770    242         0.496  0.488  -0.007  0.011
+   teammates / points            1769    242         0.497  0.485  -0.012  0.011
+   teammates / rebounds          1827    242         0.496  0.473  -0.023  0.012
+
+B. 1 PM lines, ALL games where the star was Questionable/Doubtful at 1 PM
+   group                            n  games  fair P(over)    hit     gap     SE
+   opponents                     5842    371         0.496  0.493  -0.003  0.007
+   teammates                     3669    335         0.496  0.501  +0.006  0.010
+   group                            n  games  fair P(over)    hit     gap     SE
+   assists                       1190    335         0.493  0.527  +0.034  0.014
+   points                        1239    334         0.499  0.491  -0.008  0.014
+   rebounds                      1240    335         0.495  0.488  -0.008  0.014
+   (split below uses hindsight; only the rows above are bettable)
+   group                            n  games  fair P(over)    hit     gap     SE
+   opponents / star played       3718    231         0.496  0.498  +0.002  0.009
+   opponents / star sat          2124    140         0.495  0.484  -0.012  0.012
+   teammates / star played       2275    205         0.495  0.481  -0.014  0.012
+   teammates / star sat          1394    130         0.496  0.534  +0.039  0.016
+   teammates' over hit rate at 1 PM: 50.1% (about 52.4% is needed to break even at -110)
+
+C. Line movement 1 PM -> close, teammates, games where the star sat
+   star sat     n=1327  mean line move +0.33  up 29%  down 8%
+   same line, change in fair P(over) (sat): +0.010 (SE 0.002, n=839)
